@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <rect width="900" height="420" fill="#fff"/>
+  <text x="450" y="28" text-anchor="middle" font-size="16" font-weight="bold">Illustration: inlet protection, and a saw with slurry pickup</text>
+  <text x="215" y="58" text-anchor="middle" font-weight="bold">Gravel bag barrier around a drain inlet (plan view)</text>
+  <rect x="30" y="80" width="370" height="250" fill="#d9d9d9"/>
+  <rect x="30" y="80" width="370" height="28" fill="#bfbfbf"/><text x="40" y="99" font-size="11">Curb</text>
+  <rect x="160" y="108" width="110" height="60" fill="#333"/>
+  <g stroke="#555" stroke-width="2">
+    <line x1="170" y1="118" x2="260" y2="118"/><line x1="170" y1="128" x2="260" y2="128"/><line x1="170" y1="138" x2="260" y2="138"/><line x1="170" y1="148" x2="260" y2="148"/><line x1="170" y1="158" x2="260" y2="158"/></g>
+  <text x="215" y="188" text-anchor="middle" font-size="11">Inlet grate</text>
+  <g fill="#c8b38a" stroke="#7a6640">
+    <rect x="110" y="110" width="34" height="20" rx="8"/><rect x="110" y="134" width="34" height="20" rx="8"/><rect x="110" y="158" width="34" height="20" rx="8"/><rect x="110" y="182" width="34" height="20" rx="8"/>
+    <rect x="286" y="110" width="34" height="20" rx="8"/><rect x="286" y="134" width="34" height="20" rx="8"/><rect x="286" y="158" width="34" height="20" rx="8"/><rect x="286" y="182" width="34" height="20" rx="8"/>
+    <rect x="110" y="206" width="34" height="20" rx="8"/><rect x="148" y="206" width="34" height="20" rx="8"/><rect x="186" y="206" width="34" height="20" rx="8"/><rect x="224" y="206" width="34" height="20" rx="8"/><rect x="262" y="206" width="34" height="20" rx="8"/><rect x="286" y="206" width="34" height="20" rx="8"/>
+  </g>
+  <g fill="#666"><path d="M215,320 l-8,-16 h5 v-40 h6 v40 h5 z"/></g>
+  <text x="232" y="300" font-size="11">Flow along the gutter</text>
+  <text x="215" y="350" text-anchor="middle" font-size="11">Bags butt tightly together, with no gaps.</text>
+  <text x="215" y="366" text-anchor="middle" font-size="11">Install before work starts nearby; inspect after rain.</text>
+  <line x1="450" y1="50" x2="450" y2="400" stroke="#ccc"/>
+  <text x="675" y="58" text-anchor="middle" font-weight="bold">Walk-behind saw with vacuum pickup (side view)</text>
+  <line x1="480" y1="300" x2="880" y2="300" stroke="#333" stroke-width="3"/>
+  <rect x="480" y="300" width="400" height="30" fill="#d9d9d9"/>
+  <rect x="560" y="230" width="110" height="50" rx="6" fill="#f2c12e" stroke="#333"/>
+  <circle cx="575" cy="290" r="10" fill="#333"/><circle cx="655" cy="290" r="10" fill="#333"/>
+  <circle cx="690" cy="285" r="32" fill="#eee" stroke="#333" stroke-width="2"/>
+  <rect x="660" y="248" width="62" height="36" fill="#999" stroke="#333"/><text x="691" y="270" text-anchor="middle" font-size="10">guard</text>
+  <line x1="560" y1="240" x2="510" y2="180" stroke="#333" stroke-width="4"/><line x1="500" y1="180" x2="525" y2="180" stroke="#333" stroke-width="4"/>
+  <path d="M722,262 C780,240 800,200 820,190" stroke="#2b4a73" stroke-width="6" fill="none"/>
+  <rect x="800" y="150" width="70" height="80" rx="8" fill="#9fc5e8" stroke="#2b4a73"/><text x="835" y="195" text-anchor="middle" font-size="11">Wet vac</text>
+  <g font-size="11">
+    <text x="700" y="345" text-anchor="middle">Water cools the blade; the vacuum picks up the slurry at the guard</text>
+    <text x="760" y="140">Hose to the vacuum</text>
+    <text x="490" y="160">Handle</text>
+  </g>
+  <text x="450" y="405" text-anchor="middle" font-size="11" fill="#444">Check the WPCP or SWPPP for the BMPs your contract requires (Chapter 13).</text>
+</svg>

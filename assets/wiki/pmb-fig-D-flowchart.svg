@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 520" font-family="Helvetica, Arial, sans-serif" font-size="12">
+  <rect width="980" height="520" fill="#fff"/>
+  <text x="490" y="26" text-anchor="middle" font-size="17" font-weight="bold">From locate to turn-on</text>
+  <defs><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#333"/></marker></defs>
+  <text x="20" y="62" font-weight="bold" fill="#2b4a73">Long lead path (starts at award)</text>
+  <g fill="#e8eef6" stroke="#2b4a73">
+    <rect x="20" y="75" width="140" height="44" rx="6"/><rect x="200" y="75" width="140" height="44" rx="6"/><rect x="380" y="75" width="140" height="44" rx="6"/><rect x="560" y="75" width="140" height="44" rx="6"/><rect x="740" y="75" width="140" height="44" rx="6"/>
+  </g>
+  <g text-anchor="middle"><text x="90" y="101">Submittals (9)</text><text x="270" y="101">Agency review</text><text x="450" y="94">Purchase orders</text><text x="450" y="110">(10)</text><text x="630" y="94">Fabrication and</text><text x="630" y="110">shipping</text><text x="810" y="94">Delivery and</text><text x="810" y="110">certificates</text></g>
+  <g stroke="#333" marker-end="url(#m)"><line x1="160" y1="97" x2="196" y2="97"/><line x1="340" y1="97" x2="376" y2="97"/><line x1="520" y1="97" x2="556" y2="97"/><line x1="700" y1="97" x2="736" y2="97"/></g>
+  <text x="20" y="162" font-weight="bold" fill="#6a4c00">Field path</text>
+  <g fill="#fff4d6" stroke="#6a4c00">
+    <rect x="20" y="175" width="140" height="44" rx="6"/><rect x="200" y="175" width="140" height="44" rx="6"/><rect x="380" y="175" width="140" height="44" rx="6"/><rect x="560" y="175" width="140" height="44" rx="6"/><rect x="740" y="175" width="140" height="44" rx="6"/>
+    <rect x="740" y="265" width="140" height="44" rx="6"/><rect x="560" y="265" width="140" height="44" rx="6"/><rect x="380" y="265" width="140" height="44" rx="6"/><rect x="200" y="265" width="140" height="44" rx="6"/><rect x="20" y="265" width="140" height="44" rx="6"/>
+    <rect x="20" y="355" width="140" height="44" rx="6"/><rect x="200" y="355" width="140" height="44" rx="6"/><rect x="380" y="355" width="140" height="44" rx="6"/><rect x="560" y="355" width="140" height="44" rx="6"/><rect x="740" y="355" width="140" height="44" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="90" y="194">Pre-construction,</text><text x="90" y="210">site video (8)</text>
+    <text x="270" y="194">811, locate and</text><text x="270" y="210">pothole (14)</text>
+    <text x="450" y="194">Closures, stormwater</text><text x="450" y="210">plan (12, 13)</text>
+    <text x="630" y="194">Trench or bore</text><text x="630" y="210">(15, 16)</text>
+    <text x="810" y="194">Conduit, mandrel,</text><text x="810" y="210">tracer (17, 41)</text>
+    <text x="810" y="284">Pull boxes</text><text x="810" y="300">(18)</text>
+    <text x="630" y="284">Backfill and</text><text x="630" y="300">restoration (20)</text>
+    <text x="450" y="284">Loops (19)</text>
+    <text x="270" y="284">Foundations and</text><text x="270" y="300">poles (21, 22)</text>
+    <text x="90" y="284">Wiring and</text><text x="90" y="300">grounding (23)</text>
+    <text x="90" y="374">Fiber and</text><text x="90" y="390">OTDR (24)</text>
+    <text x="270" y="374">Cabinets, signals,</text><text x="270" y="390">lighting, TMS</text>
+    <text x="450" y="374">Service energized</text><text x="450" y="390">(25)</text>
+    <text x="630" y="374">Tests and</text><text x="630" y="390">turn-on (30)</text>
+    <text x="810" y="374">Punch list and</text><text x="810" y="390">acceptance (42)</text>
+  </g>
+  <g stroke="#333" marker-end="url(#m)">
+    <line x1="160" y1="197" x2="196" y2="197"/><line x1="340" y1="197" x2="376" y2="197"/><line x1="520" y1="197" x2="556" y2="197"/><line x1="700" y1="197" x2="736" y2="197"/>
+    <line x1="810" y1="219" x2="810" y2="261"/>
+    <line x1="740" y1="287" x2="704" y2="287"/><line x1="560" y1="287" x2="524" y2="287"/><line x1="380" y1="287" x2="344" y2="287"/><line x1="200" y1="287" x2="164" y2="287"/>
+    <line x1="90" y1="309" x2="90" y2="351"/>
+    <line x1="160" y1="377" x2="196" y2="377"/><line x1="340" y1="377" x2="376" y2="377"/><line x1="520" y1="377" x2="556" y2="377"/><line x1="700" y1="377" x2="736" y2="377"/>
+  </g>
+  <path d="M810,119 C900,150 900,230 880,287" fill="none" stroke="#2b4a73" stroke-dasharray="5,4" marker-end="url(#m)"/>
+  <text x="905" y="200" fill="#2b4a73" font-size="11">poles,</text><text x="905" y="214" fill="#2b4a73" font-size="11">cabinets,</text><text x="905" y="228" fill="#2b4a73" font-size="11">fiber</text>
+  <text x="20" y="440" font-weight="bold" fill="#38761d">Agency and utility path (in parallel)</text>
+  <text x="20" y="462">Utility service application (25) leads to energization. Agency data (IP plan, timing, TMC contact) leads to configuration and integration (27, 28).</text>
+  <text x="20" y="500" font-size="11" fill="#444">Numbers in parentheses are chapters. Real jobs overlap these steps; closures and lead times rearrange them.</text>
+</svg>

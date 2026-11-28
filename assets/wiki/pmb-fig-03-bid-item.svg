@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" font-family="Helvetica, Arial, sans-serif" font-size="14">
+  <rect width="720" height="420" fill="#fff"/>
+  <text x="360" y="30" text-anchor="middle" font-size="17" font-weight="bold">What one bid item can include</text>
+  <rect x="250" y="170" width="220" height="80" rx="8" fill="#e8eef6" stroke="#2b4a73" stroke-width="2"/>
+  <text x="360" y="203" text-anchor="middle" font-weight="bold">Bid item: Pull box</text>
+  <text x="360" y="225" text-anchor="middle">Unit: each</text>
+  <g fill="#fff" stroke="#555" stroke-width="1.5">
+    <rect x="30" y="60" width="170" height="50" rx="6"/><rect x="275" y="60" width="170" height="50" rx="6"/><rect x="520" y="60" width="170" height="50" rx="6"/>
+    <rect x="30" y="310" width="170" height="50" rx="6"/><rect x="275" y="310" width="170" height="50" rx="6"/><rect x="520" y="310" width="170" height="50" rx="6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="115" y="90">Excavation</text><text x="360" y="90">Box and lid</text><text x="605" y="90">Lid marking</text>
+    <text x="115" y="340">Aggregate base</text><text x="360" y="340">Conduit entries</text><text x="605" y="340">Backfill and patch</text>
+  </g>
+  <g stroke="#2b4a73" stroke-width="1.5" fill="none" marker-end="url(#a)">
+    <line x1="115" y1="110" x2="270" y2="172"/><line x1="360" y1="110" x2="360" y2="166"/><line x1="605" y1="110" x2="450" y2="172"/>
+    <line x1="115" y1="310" x2="270" y2="248"/><line x1="360" y1="310" x2="360" y2="254"/><line x1="605" y1="310" x2="450" y2="248"/>
+  </g>
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 z" fill="#2b4a73"/></marker></defs>
+  <text x="360" y="400" text-anchor="middle" font-size="12" fill="#444">Read the payment clause. If a piece is included in the item, it can't be billed separately.</text>
+</svg>

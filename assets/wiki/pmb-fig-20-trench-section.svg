@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" font-family="Helvetica, Arial, sans-serif" font-size="13">
+  <rect width="640" height="460" fill="#fff"/>
+  <text x="320" y="26" text-anchor="middle" font-size="17" font-weight="bold">Conduit trench in pavement (typical section, not to scale)</text>
+  <rect x="40" y="60" width="560" height="380" fill="#e6d3b3"/>
+  <rect x="40" y="60" width="560" height="30" fill="#444"/>
+  <rect x="220" y="60" width="160" height="380" fill="none"/>
+  <rect x="220" y="60" width="160" height="30" fill="#222"/>
+  <rect x="220" y="90" width="160" height="40" fill="#b7b7b7"/>
+  <rect x="220" y="130" width="160" height="230" fill="#cfcfcf"/>
+  <rect x="220" y="360" width="160" height="40" fill="#efe6c8"/>
+  <line x1="220" y1="60" x2="220" y2="400" stroke="#000" stroke-width="2"/><line x1="380" y1="60" x2="380" y2="400" stroke="#000" stroke-width="2"/><line x1="220" y1="400" x2="380" y2="400" stroke="#000" stroke-width="2"/>
+  <line x1="235" y1="200" x2="365" y2="200" stroke="#e00" stroke-width="3" stroke-dasharray="8,4"/>
+  <circle cx="275" cy="370" r="16" fill="#fff" stroke="#000" stroke-width="2"/><circle cx="325" cy="370" r="16" fill="#fff" stroke="#000" stroke-width="2"/>
+  <circle cx="300" cy="392" r="2.5" fill="#c60"/>
+  <g font-size="12">
+    <line x1="380" y1="75" x2="420" y2="75" stroke="#000"/><text x="425" y="79">Permanent patch (HMA)</text>
+    <line x1="380" y1="110" x2="420" y2="110" stroke="#000"/><text x="425" y="114">Aggregate base (where required)</text>
+    <line x1="380" y1="250" x2="420" y2="250" stroke="#000"/><text x="425" y="254">Slurry or compacted backfill</text>
+    <line x1="365" y1="200" x2="420" y2="200" stroke="#000"/><text x="425" y="204">Warning tape</text>
+    <line x1="341" y1="370" x2="420" y2="370" stroke="#000"/><text x="425" y="374">Conduits on bedding</text>
+    <line x1="302" y1="392" x2="420" y2="400" stroke="#000"/><text x="425" y="404">Tracer wire</text>
+    <line x1="220" y1="50" x2="220" y2="40" stroke="#000"/><line x1="380" y1="50" x2="380" y2="40" stroke="#000"/>
+    <text x="300" y="48" text-anchor="middle">Saw cut lines</text>
+    <text x="120" y="250" text-anchor="middle">Existing soil</text>
+    <text x="120" y="80" text-anchor="middle" fill="#fff">Existing pavement</text>
+  </g>
+  <text x="320" y="452" text-anchor="middle" font-size="12" fill="#444">Depths, widths and materials come from your plans, Standard Plans and Special Provisions.</text>
+</svg>
