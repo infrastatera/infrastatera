@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-labelledby="t d">
+  <title id="t">Reading the print on a wire</title>
+  <desc id="d">A length of black insulated wire with the printed legend 8 AWG THWN-2 600V CU. Callouts explain each part: the size (No. 8 AWG), the insulation type (THWN-2, wet-rated), the voltage rating (600 V) and the metal (copper).</desc>
+  <style>
+    text { font-family: "Open Sans", Helvetica, Arial, sans-serif; fill: #262626; }
+    .h { font-size: 20px; font-weight: 600; } .l { font-size: 14px; font-weight: 600; } .s { font-size: 12px; fill: #595959; }
+    .p { font-family: "Courier New", monospace; font-size: 17px; font-weight: 700; fill: #FFFFFF; letter-spacing: 1px; }
+  </style>
+  <rect width="800" height="330" fill="#FFFFFF"/>
+  <text class="h" x="32" y="40">Reading the print on a wire</text>
+
+  <!-- wire: stripped copper end + insulated body -->
+  <rect x="32" y="128" width="58" height="22" rx="3" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <path d="M40 131 l10 16 M54 131 l10 16 M68 131 l10 16" stroke="#9C6634" stroke-width="1.5"/>
+  <rect x="86" y="118" width="690" height="42" rx="8" fill="#262626"/>
+  <text class="p" x="150" y="145">8 AWG</text>
+  <text class="p" x="290" y="145">THWN-2</text>
+  <text class="p" x="450" y="145">600V</text>
+  <text class="p" x="580" y="145">CU</text>
+  <text class="p" x="650" y="145" opacity="0.5">8 AWG…</text>
+
+  <!-- callouts -->
+  <g stroke="#0070D5" stroke-width="1.5" fill="none">
+    <path d="M180 162 V206"/><path d="M330 162 V206"/><path d="M476 162 V206"/><path d="M595 162 V206"/><path d="M60 126 V92"/>
+  </g>
+  <text class="l" x="32" y="86">Conductor (stranded copper)</text>
+  <text class="l" x="130" y="226">Size</text><text class="s" x="130" y="244">No. 8 AWG.</text><text class="s" x="130" y="260">Smaller number</text><text class="s" x="130" y="276">= bigger wire.</text>
+  <text class="l" x="280" y="226">Insulation</text><text class="s" x="280" y="244">THWN-2: thermoplastic,</text><text class="s" x="280" y="260">heat- and wet-rated,</text><text class="s" x="280" y="276">nylon jacket.</text>
+  <text class="l" x="440" y="226">Voltage</text><text class="s" x="440" y="244">Rated up to</text><text class="s" x="440" y="260">600 volts.</text>
+  <text class="l" x="570" y="226">Metal</text><text class="s" x="570" y="244">CU = copper,</text><text class="s" x="570" y="260">AL = aluminum.</text>
+
+  <text class="s" x="32" y="312">Illustration only. Real legends also show the maker, the UL listing and the date; the order varies by maker.</text>
+</svg>
