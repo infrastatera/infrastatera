@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 380" role="img" aria-labelledby="t d">
+  <title id="t">Wire sizes (AWG), drawn to scale</title>
+  <desc id="d">Cut ends of bare copper conductors from No. 14 to 4/0 AWG, drawn at the same scale. The wire gets bigger as the AWG number gets smaller: No. 10 is smaller than No. 8, which is smaller than No. 6. After No. 1 come 1/0, 2/0, 3/0 and 4/0.</desc>
+  <style>
+    text { font-family: "Open Sans", Helvetica, Arial, sans-serif; fill: #262626; }
+    .h { font-size: 20px; font-weight: 600; } .l { font-size: 15px; font-weight: 700; } .s { font-size: 12px; fill: #595959; } .a { font-size: 13px; font-weight: 600; fill: #C92A06; }
+  </style>
+  <rect width="800" height="380" fill="#FFFFFF"/>
+  <text class="h" x="32" y="40">Wire sizes (AWG), drawn to scale</text>
+  <!-- arrow -->
+  <path d="M60 74 H730" stroke="#C92A06" stroke-width="2.5"/><path d="M730 74 l-12 -7 v14 z" fill="#C92A06"/>
+  <text class="a" x="60" y="64">Smaller AWG number = bigger wire</text>
+  <text class="a" x="730" y="64" text-anchor="end">then 1/0, 2/0, 3/0, 4/0 ("aught")</text>
+  <circle cx="36.9" cy="175" r="4.9" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="36.9" y="237" text-anchor="middle">#14</text>
+  <text class="s" x="36.9" y="255" text-anchor="middle">1.63 mm</text>
+  <text class="s" x="36.9" y="271" text-anchor="middle">4.1 kcmil</text>
+  <circle cx="93.3" cy="175" r="6.1" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="93.3" y="237" text-anchor="middle">#12</text>
+  <text class="s" x="93.3" y="255" text-anchor="middle">2.05 mm</text>
+  <text class="s" x="93.3" y="271" text-anchor="middle">6.5 kcmil</text>
+  <circle cx="152.6" cy="175" r="7.8" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <circle cx="152.6" cy="175" r="16.8" fill="none" stroke="#0070D5" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text class="l" x="152.6" y="237" text-anchor="middle" fill="#0070D5">#10</text>
+  <text class="s" x="152.6" y="255" text-anchor="middle">2.59 mm</text>
+  <text class="s" x="152.6" y="271" text-anchor="middle">10.4 kcmil</text>
+  <circle cx="215.6" cy="175" r="9.8" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <circle cx="215.6" cy="175" r="18.8" fill="none" stroke="#0070D5" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text class="l" x="215.6" y="237" text-anchor="middle" fill="#0070D5">#8</text>
+  <text class="s" x="215.6" y="255" text-anchor="middle">3.26 mm</text>
+  <text class="s" x="215.6" y="271" text-anchor="middle">16.5 kcmil</text>
+  <circle cx="283.1" cy="175" r="12.3" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <circle cx="283.1" cy="175" r="21.3" fill="none" stroke="#0070D5" stroke-width="1.5" stroke-dasharray="4 3"/>
+  <text class="l" x="283.1" y="237" text-anchor="middle" fill="#0070D5">#6</text>
+  <text class="s" x="283.1" y="255" text-anchor="middle">4.11 mm</text>
+  <text class="s" x="283.1" y="271" text-anchor="middle">26.2 kcmil</text>
+  <circle cx="356.4" cy="175" r="15.6" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="356.4" y="237" text-anchor="middle">#4</text>
+  <text class="s" x="356.4" y="255" text-anchor="middle">5.19 mm</text>
+  <text class="s" x="356.4" y="271" text-anchor="middle">41.7 kcmil</text>
+  <circle cx="437.0" cy="175" r="19.6" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="437.0" y="237" text-anchor="middle">#2</text>
+  <text class="s" x="437.0" y="255" text-anchor="middle">6.54 mm</text>
+  <text class="s" x="437.0" y="271" text-anchor="middle">66.4 kcmil</text>
+  <circle cx="526.8" cy="175" r="24.8" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="526.8" y="237" text-anchor="middle">1/0</text>
+  <text class="s" x="526.8" y="255" text-anchor="middle">8.25 mm</text>
+  <text class="s" x="526.8" y="271" text-anchor="middle">105.6 kcmil</text>
+  <circle cx="624.7" cy="175" r="27.8" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="624.7" y="237" text-anchor="middle">2/0</text>
+  <text class="s" x="624.7" y="255" text-anchor="middle">9.27 mm</text>
+  <text class="s" x="624.7" y="271" text-anchor="middle">133.1 kcmil</text>
+  <circle cx="733.0" cy="175" r="35.0" fill="#C98B4B" stroke="#9C6634" stroke-width="1.5"/>
+  <text class="l" x="733.0" y="237" text-anchor="middle">4/0</text>
+  <text class="s" x="733.0" y="255" text-anchor="middle">11.68 mm</text>
+  <text class="s" x="733.0" y="271" text-anchor="middle">211.6 kcmil</text>
+  <text class="s" x="32" y="310">Blue: #10, #8 and #6. #6 has about 2.5 times the copper of #10, so it carries much more current.</text>
+  <text class="s" x="32" y="328">Bigger than 4/0, sizes are given in kcmil (250, 350, 500 kcmil...).</text>
+  <text class="s" x="32" y="356">Bare solid copper diameters, same scale for every size. Stranded wire is slightly larger; insulation adds more.</text>
+</svg>
