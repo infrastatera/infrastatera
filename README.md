@@ -10,8 +10,8 @@ demo/index.html     All demos page (infrastatera.com/demo), built from js/demos.
 js/demos.js         Demo catalog: add new demos here
 css/style.css       All styles (Open Sans, showroom layout, responsive)
 js/main.js          Mobile menu, dismissible announcement bar, footer year
-assets/logo.svg     Brand mark (hexagon + I-beam)
-assets/favicon.svg
+assets/logo.svg     Brand mark (IS monogram, red)
+assets/favicon.svg  White-on-red version for browser tabs
 assets/img/         Hero photo and demo screenshots
 ```
 
@@ -32,7 +32,7 @@ The homepage has two doors, "I'm a contractor" and "I'm an engineer or inspector
 ## Editing
 
 - **Featured demo links** on the homepage live in `index.html` (search for `vercel.app` and `defect-capture-demo`); the full list lives in `js/demos.js`.
-- **Colors** are CSS variables at the top of `css/style.css`: `--blue` for buttons and links, `--brand` / `--tier` for the logo red-orange and small labels.
+- **Colors** are CSS variables at the top of `css/style.css`: `--blue` for buttons and links, `--brand` / `--tier` for the logo red and small labels.
 - **Hero photo**: `assets/img/hero-interchange.jpg` — "Aerial Night View of City Highway Interchange" by Raj Manohar on Pexels (free to use).
 
 ## SEO

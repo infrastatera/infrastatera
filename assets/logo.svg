@@ -1,11 +1,7 @@
-<svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <!-- Hexagon background -->
-  <polygon points="100,10 178,55 178,145 100,190 22,145 22,55" fill="#FF3008"/>
-
-  <!-- I-beam (top flange) -->
-  <rect x="60" y="62" width="80" height="18" rx="7" fill="white"/>
-  <!-- I-beam (web/middle) -->
-  <rect x="88" y="80" width="24" height="40" rx="5" fill="white"/>
-  <!-- I-beam (bottom flange) -->
-  <rect x="60" y="120" width="80" height="18" rx="7" fill="white"/>
+<svg viewBox="0 0 200 200" fill="#E31818" xmlns="http://www.w3.org/2000/svg">
+  <!-- IS monogram: the I as a steel beam, the S in three cut pieces -->
+  <polygon points="8,9.18 85.89,9.18 56.9,38.17 56.9,161.83 85.89,190.82 8,190.82 8,157.75 23.83,157.75 23.83,42.25 8,42.25"/>
+  <polygon points="97.02,9.18 159.71,9.18 192,41.46 192,67.01 158.93,67.01 158.93,52.9 148.12,42.25 108.46,42.25 97.81,52.9 97.81,64.34 67.4,38.64"/>
+  <polygon points="64.74,46.63 108.46,83.47 159.87,83.47 192,115.44 192,153.37 148.27,116.53 96.87,116.53 64.74,84.56"/>
+  <polygon points="64.74,133.3 97.81,133.3 97.81,147.1 108.46,157.75 148.27,157.75 158.93,147.1 158.93,135.66 189.18,161.36 159.87,190.82 96.87,190.82 64.74,158.7"/>
 </svg>
