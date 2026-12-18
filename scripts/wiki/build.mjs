@@ -279,10 +279,8 @@ ${body}
         </div>
         <div>
           <h2>Services</h2>
-          <a href="${up}#services">Audit &amp; Strategy</a>
-          <a href="${up}#services">Custom Field Apps</a>
-          <a href="${up}#services">Smart Infrastructure &amp; AI</a>
-          <a href="${up}#services">Training &amp; Adoption</a>
+          <a href="${up}#services">Ready-made apps</a>
+          <a href="${up}#services">Custom apps and websites</a>
         </div>
         <div>
           <h2>Contact</h2>

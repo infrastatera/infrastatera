@@ -4,7 +4,7 @@
 // builds its cards from this list. Put screenshots in assets/img/ (a desktop
 // shot about 800x500 and, optionally, a phone shot about 780x1688).
 //
-//   group:       which section it appears in: 'websites' or 'tools' (see INFRASTATERA_DEMO_GROUPS)
+//   group:       which section it appears in: 'contractors', 'inspections' or 'websites' (see INFRASTATERA_DEMO_GROUPS)
 //   need:        optional; which /start answer the "Build one like this" button preselects (default: website or app)
 //   status:      short label shown above the title ("New demo", "Deployed in the field", "Beta"...)
 //   title:       demo name
@@ -57,7 +57,7 @@ window.INFRASTATERA_DEMOS = [
   },
   {
     status: 'Live demo',
-    group: 'tools',
+    group: 'contractors',
     need: 'bidding',
     title: 'Caltrans Bid Finder',
     description: 'Every advertised Caltrans project in your districts, filtered by estimate and scanned for electrical bid items. Track each bid from new to bidding and get email alerts when a match is posted.',
@@ -68,7 +68,7 @@ window.INFRASTATERA_DEMOS = [
   },
   {
     status: 'Live demo',
-    group: 'tools',
+    group: 'contractors',
     need: 'automate',
     title: 'Submittal Generator',
     description: 'Fill a short form and download a formatted submittal cover sheet as Word or PDF. Numbering and revisions (004-R1) are handled for you, with a live preview as you type.',
@@ -79,7 +79,7 @@ window.INFRASTATERA_DEMOS = [
   },
   {
     status: 'Live demo',
-    group: 'tools',
+    group: 'inspections',
     title: 'Defect Capture',
     description: 'Photograph a concrete defect, rate it with AASHTO condition states and pin it on the map. Engineers review it from the office instantly and flag repair, reinforce or revisit.',
     tags: ['Inspections', 'AASHTO', 'Map review', 'PDF export'],
@@ -89,7 +89,7 @@ window.INFRASTATERA_DEMOS = [
   },
   {
     status: 'Deployed in the field',
-    group: 'tools',
+    group: 'contractors',
     title: 'Field Management App',
     description: "Daily logs, plans and material requests from the foreman's phone to the office dashboard. In daily use by a Caltrans contractor's crew.",
     tags: ['Daily logs', 'Material requests', 'Submittals & RFIs', 'Multi-project'],
@@ -101,8 +101,9 @@ window.INFRASTATERA_DEMOS = [
 
 // Sections on the /demo page, in order. Each demo's `group` must match an id here.
 window.INFRASTATERA_DEMO_GROUPS = [
-  { id: 'tools', title: 'Field and office tools', lead: 'Apps that replace spreadsheets and paperwork for bidding, submittals, inspections and daily logs.' },
-  { id: 'websites', title: 'Websites', lead: 'Sites for subcontractors and suppliers on agency work: certifications, past projects, capability statement and quote or bid forms.' }
+  { id: 'contractors', title: 'For contractors', lead: 'Apps that replace spreadsheets and paperwork for bidding, submittals, material requests and daily logs.' },
+  { id: 'inspections', title: 'For engineers and inspectors', lead: 'Capture defects on site and review them from the office.' },
+  { id: 'websites', title: 'Websites', lead: 'Sites for subcontractors, suppliers and survey firms on agency work: certifications, past projects, capability statement and quote or bid forms.' }
 ];
 
 // Renders the catalog into any element with [data-demo-grid].
@@ -197,4 +198,9 @@ window.INFRASTATERA_DEMO_GROUPS = [
 
     (grids[d.group] || grid).appendChild(card);
   });
+
+  // The sections are built after the page loads, so go to the one in the address (demo/#contractors). #tools is the old name.
+  var hash = location.hash.slice(1);
+  var target = hash && document.getElementById(hash === 'tools' ? 'contractors' : hash);
+  if (target && grid.contains(target)) target.scrollIntoView();
 })();
