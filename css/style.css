@@ -246,7 +246,7 @@ a { color: var(--blue); }
   background: var(--dark); min-height: 520px; padding: 48px;
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
 }
-.why-brand img { width: 200px; height: 200px; margin-bottom: 16px; }
+.why-brand img { width: 200px; height: 200px; margin-bottom: 16px; background: var(--white); border-radius: 36px; padding: 26px; }
 .why-name { color: var(--white); font-size: 28px; font-weight: 600; letter-spacing: var(--track-head); }
 .why-tag { color: var(--footer-link); font-size: 14px; }
 .why-body {
@@ -303,6 +303,9 @@ a { color: var(--blue); }
 @media (max-width: 640px) {
   .footer-inner { padding: 32px 20px 24px; }
 }
+
+/* The logo is always red on white, so it gets a white tile on dark backgrounds */
+.footer-brand img { background: var(--white); border-radius: 6px; padding: 3px; }
 
 /* ---------- Home: link to the full demo page ---------- */
 .demos-more { display: flex; justify-content: center; padding: 32px 16px 0; }
