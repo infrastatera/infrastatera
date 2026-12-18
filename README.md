@@ -11,7 +11,7 @@ js/demos.js         Demo catalog: add new demos here
 css/style.css       All styles (Open Sans, showroom layout, responsive)
 js/main.js          Mobile menu, dismissible announcement bar, footer year
 assets/logo.svg     Brand mark (IS monogram, red)
-assets/favicon.svg  White-on-red version for browser tabs
+assets/favicon.svg  Red on a white tile, for browser tabs
 assets/img/         Hero photo and demo screenshots
 ```
 
