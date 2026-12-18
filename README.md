@@ -27,7 +27,7 @@ npx vite        # or: python3 -m http.server 3000
 2. Open `js/demos.js`, copy one `{ ... }` block in `INFRASTATERA_DEMOS` and fill it in. The order in the list is the order on the page.
 3. The demo appears on [infrastatera.com/demo](https://infrastatera.com/demo/) automatically.
 
-The homepage shows two featured demos as large tiles (hand-written in `index.html`) plus a "See all demos" button. Swap a featured tile there only if you want a new demo on the homepage too.
+The homepage has two doors, "I'm a contractor" and "I'm an engineer or inspector" (hand-written in `index.html`). Each shows one featured demo and links to its section of the demo page (`demo/#contractors`, `demo/#inspections`). The section comes from each demo's `group` in `js/demos.js`. Swap a featured tile there only if you want a new demo on the homepage too.
 
 ## Editing
 
