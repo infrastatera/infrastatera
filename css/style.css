@@ -110,6 +110,7 @@ a { color: var(--blue); }
   display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink);
   font-size: 18px; font-weight: 600; letter-spacing: var(--track-head);
 }
+.brand-red { color: var(--brand); }
 .nav-menu { display: flex; align-items: center; gap: 32px; font-size: 14px; }
 .nav-menu a:not(.btn) { color: var(--nav-ink); text-decoration: none; }
 .nav-menu a:not(.btn):hover { color: var(--blue); }
